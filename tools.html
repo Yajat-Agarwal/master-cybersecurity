@@ -27,9 +27,12 @@
     footer{margin-top:28px;border-top:1px solid rgba(255,255,255,0.04);padding-top:12px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between}
   </style>
   <link rel="stylesheet" href="site-enhancements.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8407733774677484"
+     crossorigin="anonymous"></script>
 </head>
 <body>
   <div id="particles-js"></div>
+
 
   <div class="container">
     <header>
@@ -45,14 +48,17 @@
       </nav>
     </header>
 
+
     <main>
       <section class="page-shell" aria-labelledby="tools-title">
         <div class="bg-img" style="background-image:url('https://cdn.pixabay.com/photo/2022/12/07/02/56/person-7640091_960_720.jpg')"></div>
         <div class="bg-overlay"></div>
 
+
         <div class="content">
           <h2 id="tools-title">Tool categories & safe use</h2>
           <p class="muted">This page lists tool categories and responsible usage notes — it intentionally avoids step-by-step exploit instructions for live systems.</p>
+
 
           <div class="grid">
             <div class="card">
@@ -60,46 +66,11 @@
               <p class="muted" style="margin-top:8px">OSINT tools for public information gathering. Respect privacy and robots.txt; do not harvest data illegally.</p>
             </div>
 
+
             <div class="card">
               <h4 style="margin:0">Scanning & Enumeration</h4>
               <p class="muted" style="margin-top:8px">Nmap, masscan — limit to scoped targets or lab environments.</p>
             </div>
 
-            <div class="card">
-              <h4 style="margin:0">Web Testing</h4>
-              <p class="muted" style="margin-top:8px">Burp Suite, proxies and scanners. Use safe labs and careful scope rules.</p>
-            </div>
 
             <div class="card">
-              <h4 style="margin:0">Forensics & Logging</h4>
-              <p class="muted" style="margin-top:8px">Wireshark and log tooling for incident investigation and evidence preservation.</p>
-            </div>
-          </div>
-
-          <div class="card" style="margin-top:12px">
-            <h4 style="margin:0">Example command snippets (lab only)</h4>
-            <pre class="code"># Nmap simple scan
-nmap -sS -sV -Pn target.example.com
-
-# View packets (Wireshark) - capture on appropriate interface
-wireshark</pre>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <div>Made with ❤️ — EthicalHackingHub</div>
-      <div class="muted">© 2025</div>
-    </footer>
-  </div>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', function(){
-      if(window.particlesJS){ particlesJS('particles-js', { particles:{number:{value:65}, color:{value:"#10b981"}, opacity:{value:0.45}, size:{value:3}, line_linked:{enable:true,distance:130,color:"#10b981",opacity:0.12,width:1}, move:{enable:true,speed:1.6}}, interactivity:{events:{onhover:{enable:true,mode:"repulse"}}}, retina_detect:true }); }
-      setInterval(()=>{ document.querySelectorAll('.bg-img').forEach(b=>{ b.style.transform = `scale(${1 + Math.random()*0.03}) translateY(${(Math.random()*6)-3}px)` }) },9000);
-    });
-  </script>
-  <script src="site-enhancements.js" defer></script>
-</body>
-</html>
