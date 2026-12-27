@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ethical Hacking Hub — Contact</title>
+  <meta name="description" content="Contact & responsible disclosure" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+  <style>
+    :root{--bg:#071022;--muted:#98a0ab;--accent:#10b981;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui;color:#e6eef6;background:linear-gradient(180deg,#04060a 0%, #071022 100%)}
+    .container{max-width:900px;margin:0 auto;padding:22px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    h1{font-weight:800;margin:0;font-size:20px;color:var(--accent)}
+    nav a{color:var(--muted);margin-left:14px;text-decoration:none;font-size:14px}
+    .page-shell{position:relative;border-radius:14px;overflow:hidden;margin-top:18px;padding:28px;min-height:62vh}
+    .bg-img{position:absolute;inset:0;background-size:cover;background-position:center;z-index:-2}
+    .bg-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0.55),rgba(0,0,0,0.45));backdrop-filter:blur(4px);z-index:-1}
+    .content{position:relative;z-index:1}
+    #particles-js{position:fixed;inset:0;z-index:-3;pointer-events:none}
+    .muted{color:var(--muted)}
+    .form{background:var(--glass);padding:16px;border-radius:12px;max-width:640px}
+    input[type=text],input[type=email],textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:rgba(255,255,255,0.02);color:#e6eef6;resize:vertical}
+    .btn.primary{background:var(--accent);color:#031617;padding:10px 14px;border-radius:8px;border:none;font-weight:700}
+    footer{margin-top:28px;border-top:1px solid rgba(255,255,255,0.04);padding-top:12px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between}
+  </style>
+  <link rel="stylesheet" href="site-enhancements.css">
+</head>
+<body>
+  <div id="particles-js"></div>
+
+  <div class="container">
+    <header>
+      <h1>Ethical<span style="color:#fff;margin-left:6px">Hacking Hub</span></h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="tutorials.html">Tutorials</a>
+        <a href="resources.html">Resources</a>
+        <a href="tools.html">Tools</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-shell" aria-labelledby="contact-title">
+        <div class="bg-img" style="background-image:url('https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1700&q=80')"></div>
+        <div class="bg-overlay"></div>
+
+        <div class="content">
+          <h2 id="contact-title">Contact & Responsible Disclosure</h2>
+          <p class="muted">If you have a security report, include scope, affected resources, and high-level reproduction steps (do not include exploit code in public messages).</p>
+
+          <form class="form" id="contactForm" style="margin-top:12px" onsubmit="submitForm(event)">
+            <label class="muted">Name</label>
+            <input type="text" id="name" required>
+
+            <label class="muted" style="margin-top:10px">Email</label>
+            <input type="email" id="email" required>
+
+            <label class="muted" style="margin-top:10px">Summary</label>
+            <textarea id="summary" rows="6" required></textarea>
+
+            <div style="margin-top:12px">
+              <button class="btn primary" type="submit">Send report</button>
+            </div>
+            <p class="muted" style="margin-top:8px;font-size:13px"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>Made with ❤️ — EthicalHackingHub</div>
+      <div class="muted">© 2025</div>
+    </footer>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      if(window.particlesJS){ particlesJS('particles-js', { particles:{number:{value:55}, color:{value:"#10b981"}, opacity:{value:0.45}, size:{value:3}, line_linked:{enable:true,distance:130,color:"#10b981",opacity:0.12,width:1}, move:{enable:true,speed:1.3}}, interactivity:{events:{onhover:{enable:true,mode:"repulse"}}}, retina_detect:true }); }
+      setInterval(()=>{ document.querySelectorAll('.bg-img').forEach(b=>{ b.style.transform = `scale(${1 + Math.random()*0.03}) translateY(${(Math.random()*6)-3}px)` }) },9000);
+    });
+
+    function submitForm(e){
+      e.preventDefault();
+      // Demo-only: show a toast and reset
+      alert('Thank you — demo report captured. In production, send via secure backend.');
+      document.getElementById('contactForm').reset();
+    }
+  </script>
+  <script src="site-enhancements.js" defer></script>
+</body>
+</html>

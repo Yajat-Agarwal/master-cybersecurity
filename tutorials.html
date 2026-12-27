@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MΛSTΞR CYBΞRSΞCURITY — Tutorials</title>
+  <meta name="description" content="Tutorials and learning path" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+  <style>
+    :root{--bg:#071022;--muted:#98a0ab;--accent:#10b981;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui;color:#e6eef6;background:#071022}
+    .container{max-width:1100px;margin:0 auto;padding:0}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 22px;background:rgba(7,16,34,0.85)}
+    h1{font-weight:800;margin:0;font-size:20px;color:var(--accent)}
+    nav a{color:var(--muted);margin-left:14px;text-decoration:none;font-size:14px}
+    nav a.active{color:#fff}
+    #particles-js{position:fixed;inset:0;z-index:-3;pointer-events:none}
+
+    .page-shell{position:relative;overflow:hidden;margin:0;padding:0;min-height:100vh}
+    .bg-img{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform 12s linear, filter 0.3s;z-index:-2;filter:brightness(0.65)}
+    .bg-img:hover{transform: scale(1.05) translateY(-5px);filter:brightness(0.8);}
+    .bg-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0.55),rgba(0,0,0,0.45));backdrop-filter:blur(4px);z-index:-1}
+
+    .content{position:relative;z-index:1;padding:50px 22px;}
+    .muted{color:var(--muted)}
+
+    .steps{display:grid;gap:12px;margin-top:20px}
+    .step{background: var(--glass);padding:16px;border-radius:10px;border:1px solid rgba(255,255,255,0.02);transition: transform 0.3s, box-shadow 0.3s, background 0.3s;}
+    .step:hover{transform: translateY(-6px);box-shadow:0 8px 20px rgba(16,185,129,0.4);background: rgba(16,185,129,0.05);}
+
+    footer{padding:12px 22px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;background:rgba(7,16,34,0.85);}
+    footer a{color:var(--muted);margin-left:12px;text-decoration:none}
+    footer a:hover{color:var(--accent)}
+  </style>
+  <link rel="stylesheet" href="site-enhancements.css">
+</head>
+<body>
+  <div id="particles-js"></div>
+  <div class="container">
+    <header>
+      <h1>MΛSTΞR <span style="color:#fff;margin-left:6px">CYBΞRSΞCURITY</span></h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="tutorials.html" class="active">Tutorials</a>
+        <a href="resources.html">Resources</a>
+        <a href="tools.html">Tools</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-shell" aria-labelledby="tutorials-title">
+        <div class="bg-img" style="background-image:url('https://img-blog.csdnimg.cn/19b544acd6d945dfbdb1ffe426eecd5a.png')"></div>
+        <div class="bg-overlay"></div>
+        <div class="content">
+          <h2 id="tutorials-title">Tutorials & Learning Path</h2>
+          <p class="muted">High-level path — conceptual guidance and safe practice recommendations. No exploit recipes are provided.</p>
+
+          <div class="steps">
+            <div class="step"><strong>1. Foundations</strong><p class="muted" style="margin:6px 0 0">Networking (TCP/IP), OS basics (Linux), and scripting (Python/Bash).</p></div>
+            <div class="step"><strong>2. Security Fundamentals</strong><p class="muted" style="margin:6px 0 0">Auth, crypto basics, secure architecture.</p></div>
+            <div class="step"><strong>3. Recon & Mapping</strong><p class="muted" style="margin:6px 0 0">OSINT, passive info gathering — always within legal scope.</p></div>
+            <div class="step"><strong>4. Assessment (lab only)</strong><p class="muted" style="margin:6px 0 0">Scanning & enumeration in isolated labs; interpret results responsibly.</p></div>
+            <div class="step"><strong>5. Reporting</strong><p class="muted" style="margin:6px 0 0">Clear finding reports and remediation advice; follow disclosure policies.</p></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>© YAJAT AGARWAL 2025</div>
+      <div>
+        EthicalHackingHub
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Policy</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      if(window.particlesJS){
+        particlesJS('particles-js', { particles:{number:{value:55}, color:{value:'#10b981'}, opacity:{value:0.45}, size:{value:3}, line_linked:{enable:true,distance:130,color:'#10b981',opacity:0.12,width:1}, move:{enable:true,speed:1.5}}, interactivity:{events:{onhover:{enable:true,mode:'repulse'}}}, retina_detect:true });
+      }
+      setInterval(()=>{ document.querySelectorAll('.bg-img').forEach(b=>{ b.style.transform = `scale(${1 + Math.random()*0.03}) translateY(${(Math.random()*6)-3}px)` }) },9000);
+    });
+  </script>
+  <script src="site-enhancements.js" defer></script>
+</body>
+</html>

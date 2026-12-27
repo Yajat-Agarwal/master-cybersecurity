@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MΛSTΞR CYBΞRSΞCURITY — About</title>
+  <meta name="description" content="About MΛSTΞR CYBΞRSΞCURITY — mission, team, legal & community guidelines" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+  <style>
+    :root{--bg:#071022;--muted:#98a0ab;--accent:#10b981;--glass:rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial;color:#e6eef6;background:linear-gradient(180deg,#03040a 0%, #071022 100%);-webkit-font-smoothing:antialiased}
+    .wrap{max-width:1150px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+    h1{font-weight:800;margin:0;font-size:20px;color:var(--accent)}
+    nav a{color:var(--muted);margin-left:14px;text-decoration:none;font-size:14px}
+    nav a.active{color:#fff}
+
+    #particles-js{position:fixed;inset:0;z-index:-4;pointer-events:none}
+    .hero{position:relative;border-radius:14px;overflow:hidden;padding:36px;background-image:linear-gradient(180deg,rgba(2,6,12,0.6),rgba(2,6,12,0.4)),url('https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1700&q=80');background-size:cover;background-position:center}
+    .hero-inner{display:flex;gap:28px;align-items:flex-start}
+    .hero-left{flex:1}
+    .hero h2{font-size:32px;margin:0 0 8px}
+    .lead{color:var(--muted);margin-bottom:12px}
+
+    .shell{display:grid;grid-template-columns:1fr 340px;gap:18px;margin-top:20px}
+    .card{background:var(--glass);padding:18px;border-radius:12px;backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.03)}
+    .muted{color:var(--muted)}
+
+    aside .card h4{margin:0 0 8px}
+
+    .grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px}
+    .team-person{display:flex;gap:12px;align-items:center}
+
+    footer{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,0.04);display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:13px}
+    .footer-right{color:var(--accent);font-weight:700}
+
+    @media(max-width:920px){.shell{grid-template-columns:1fr}.hero-inner{flex-direction:column}.hero h2{font-size:26px}}
+  </style>
+  <link rel="stylesheet" href="site-enhancements.css">
+</head>
+<body>
+  <div id="particles-js"></div>
+  <div class="wrap">
+    <header>
+      <h1>MΛSTΞR CYBΞRSΞCURITY</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="tutorials.html">Tutorials</a>
+        <a href="resources.html">Resources</a>
+        <a href="tools.html">Tools</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="about-title">
+        <div class="hero-inner">
+          <div class="hero-left">
+            <h2 id="about-title">MΛSTΞR CYBΞRSΞCURITY</h2>
+            <p class="lead">We provide structured, ethical, and practical cybersecurity education. We emphasize lawfulness, privacy, and responsible disclosure — practice only on systems you own or have explicit permission to test.</p>
+            <div style="display:flex;gap:10px;margin-top:12px">
+              <a class="btn" href="contact.html" style="background:linear-gradient(90deg,var(--accent),#059669);color:#021012;padding:10px 14px;border-radius:10px;font-weight:700">Get in touch</a>
+              <a class="muted" href="#mission">Our Mission</a>
+            </div>
+          </div>
+
+          <aside style="width:360px">
+            <div class="card">
+              <h4 style="margin:0">Community Code of Conduct</h4>
+              <p class="muted" style="margin-top:8px">Respect privacy. Avoid publishing exploit code that harms live systems. Report vulnerabilities responsibly. Harassment, discrimination, or illegal behavior will not be tolerated.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="shell">
+        <div>
+          <div class="card" id="mission">
+            <h3 style="margin-top:0">Mission</h3>
+            <p class="muted">Make security learning accessible and safe — from fundamentals to advanced pentesting — with curated labs, guided resources, and an emphasis on legal & ethical practice.</p>
+
+            <div class="grid-cards">
+              <div class="card" style="background-image:linear-gradient(180deg,rgba(0,0,0,0.35),rgba(0,0,0,0.5)),url('https://cdn.pixabay.com/photo/2022/04/09/15/06/cyber-7121610_960_720.jpg')">
+                <h4>Labs & Hubs</h4>
+                <p class="muted">Realistic, isolated environments for safe practice.</p>
+              </div>
+
+              <div class="card" style="background-image:linear-gradient(180deg,rgba(0,0,0,0.35),rgba(0,0,0,0.5)),url('https://cdn.pixabay.com/photo/2016/11/19/22/52/coding-1841550_1280.jpg')">
+                <h4>Guided Tutorials</h4>
+                <p class="muted">Step-by-step walkthroughs with checkpoints and hints.</p>
+              </div>
+
+              <div class="card" style="background-image:linear-gradient(180deg,rgba(0,0,0,0.35),rgba(0,0,0,0.5)),url('https://cdn.pixabay.com/photo/2017/05/17/15/08/ransomware-2321110_960_720.jpg')">
+                <h4>Responsible Disclosure</h4>
+                <p class="muted">Teach safe reporting, coordination, and remediation best practices.</p>
+              </div>
+            </div>
+
+            <h4 style="margin-top:18px">Legal disclaimer</h4>
+            <p class="muted">This site is educational. It does not endorse or facilitate illegal activity. Users are responsible for complying with local laws and scope agreements. Never attempt to access systems without explicit permission.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="flex:1;text-align:left">© YAJAT AGARWAL 2025</div>
+      <div class="footer-right">MΛSTΞR CYBΞRSΞCURITY</div>
+    </footer>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      if(window.particlesJS){
+        particlesJS('particles-js', {
+          particles: { number:{value:70}, color:{value:'#10b981'}, shape:{type:'circle'}, opacity:{value:0.45}, size:{value:2.2}, line_linked:{enable:true,distance:120,color:'#10b981',opacity:0.08,width:1}, move:{enable:true,speed:1.1} },
+          interactivity:{ events:{ onhover:{ enable:true, mode:'repulse' } } },
+          retina_detect:true
+        });
+      }
+
+      const hero = document.querySelector('.hero');
+      if(hero){
+        window.addEventListener('mousemove',(ev)=>{
+          const x = (ev.clientX/window.innerWidth - 0.5)*8;
+          const y = (ev.clientY/window.innerHeight - 0.5)*6;
+          hero.style.transform = `translate(${x}px,${y}px)`;
+        });
+      }
+    });
+  </script>
+  <script src="site-enhancements.js" defer></script>
+</body>
+</html>

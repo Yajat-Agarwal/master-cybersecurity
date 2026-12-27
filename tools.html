@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ethical Hacking Hub — Tools</title>
+  <meta name="description" content="Tool categories and safe usage guidance" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+  <style>
+    :root{--bg:#071022;--muted:#98a0ab;--accent:#10b981;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui;color:#e6eef6;background:linear-gradient(180deg,#04060a 0%, #071022 100%)}
+    .container{max-width:1100px;margin:0 auto;padding:22px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    h1{font-weight:800;margin:0;font-size:20px;color:var(--accent)}
+    nav a{color:var(--muted);margin-left:14px;text-decoration:none;font-size:14px}
+    .page-shell{position:relative;border-radius:14px;overflow:hidden;margin-top:18px;padding:28px;min-height:62vh}
+    .bg-img{position:absolute;inset:0;background-size:cover;background-position:center;z-index:-2}
+    .bg-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0.55),rgba(0,0,0,0.45));backdrop-filter:blur(4px);z-index:-1}
+    .content{position:relative;z-index:1}
+    #particles-js{position:fixed;inset:0;z-index:-3;pointer-events:none}
+    .muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:12px}
+    .card{background:var(--glass);padding:16px;border-radius:12px}
+    pre.code{background:rgba(0,0,0,0.45);padding:12px;border-radius:8px;color:#b4f7d0;font-size:13px;overflow:auto}
+    footer{margin-top:28px;border-top:1px solid rgba(255,255,255,0.04);padding-top:12px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between}
+  </style>
+  <link rel="stylesheet" href="site-enhancements.css">
+</head>
+<body>
+  <div id="particles-js"></div>
+
+  <div class="container">
+    <header>
+      <h1>Ethical<span style="color:#fff;margin-left:6px">Hacking Hub</span></h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="tutorials.html">Tutorials</a>
+        <a href="resources.html">Resources</a>
+        <a href="tools.html" class="active">Tools</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-shell" aria-labelledby="tools-title">
+        <div class="bg-img" style="background-image:url('https://cdn.pixabay.com/photo/2022/12/07/02/56/person-7640091_960_720.jpg')"></div>
+        <div class="bg-overlay"></div>
+
+        <div class="content">
+          <h2 id="tools-title">Tool categories & safe use</h2>
+          <p class="muted">This page lists tool categories and responsible usage notes — it intentionally avoids step-by-step exploit instructions for live systems.</p>
+
+          <div class="grid">
+            <div class="card">
+              <h4 style="margin:0">Reconnaissance</h4>
+              <p class="muted" style="margin-top:8px">OSINT tools for public information gathering. Respect privacy and robots.txt; do not harvest data illegally.</p>
+            </div>
+
+            <div class="card">
+              <h4 style="margin:0">Scanning & Enumeration</h4>
+              <p class="muted" style="margin-top:8px">Nmap, masscan — limit to scoped targets or lab environments.</p>
+            </div>
+
+            <div class="card">
+              <h4 style="margin:0">Web Testing</h4>
+              <p class="muted" style="margin-top:8px">Burp Suite, proxies and scanners. Use safe labs and careful scope rules.</p>
+            </div>
+
+            <div class="card">
+              <h4 style="margin:0">Forensics & Logging</h4>
+              <p class="muted" style="margin-top:8px">Wireshark and log tooling for incident investigation and evidence preservation.</p>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <h4 style="margin:0">Example command snippets (lab only)</h4>
+            <pre class="code"># Nmap simple scan
+nmap -sS -sV -Pn target.example.com
+
+# View packets (Wireshark) - capture on appropriate interface
+wireshark</pre>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>Made with ❤️ — EthicalHackingHub</div>
+      <div class="muted">© 2025</div>
+    </footer>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      if(window.particlesJS){ particlesJS('particles-js', { particles:{number:{value:65}, color:{value:"#10b981"}, opacity:{value:0.45}, size:{value:3}, line_linked:{enable:true,distance:130,color:"#10b981",opacity:0.12,width:1}, move:{enable:true,speed:1.6}}, interactivity:{events:{onhover:{enable:true,mode:"repulse"}}}, retina_detect:true }); }
+      setInterval(()=>{ document.querySelectorAll('.bg-img').forEach(b=>{ b.style.transform = `scale(${1 + Math.random()*0.03}) translateY(${(Math.random()*6)-3}px)` }) },9000);
+    });
+  </script>
+  <script src="site-enhancements.js" defer></script>
+</body>
+</html>
