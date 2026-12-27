@@ -4,8 +4,8 @@ export async function onRequestPost({ request, env }) {
  if (origin && origin !== new URL(request.url).origin) return json({ error: "Requests from this origin are not accepted." }, 403);
  let data; try { const raw = await request.text(); if (raw.length > 12000) return json({ error: "Message is too large." }, 413); data = JSON.parse(raw); } catch { return json({ error: "Please send a valid message." }, 400); }
  if (typeof data.website === "string" && data.website.trim()) return json({ ok: true });
- const name = String(data.name || "").trim(), email = String(data.email || "").trim(), message = String(data.summary || "").trim();
- if (!name || name.length > 100 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254 || !message || message.length > 5000) return json({ error: "Please check your name, email, and message." }, 400);
+ const name = String(data.name || "").trim(), email = String(data.email || "").trim(), message = String(data.summary || "").trim(), at = String(data.email || "").indexOf("@");
+ if (!name || name.length > 100 || at < 1 || email.indexOf(".", at) < at + 2 || email.length > 254 || !message || message.length > 5000) return json({ error: "Please check your name, email, and message." }, 400);
  if (!env.CONTACT_MESSAGES) return json({ error: "The contact service is not configured yet." }, 503);
  const createdAt = new Date().toISOString();
  try { await env.CONTACT_MESSAGES.prepare("INSERT INTO contact_messages (id, name, email, message, created_at) VALUES (?, ?, ?, ?, ?)").bind(crypto.randomUUID(), name, email, message, createdAt).run(); } catch { return json({ error: "The message could not be saved. Please try again later." }, 503); }
