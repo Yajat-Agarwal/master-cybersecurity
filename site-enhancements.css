@@ -1,3 +1,5 @@
+
+nav a[href="contact.html"]{display:none!important}
 /* Shared visual system and motion for the MΛSTΞR CYBΞRSΞCURITY site. */
 :root{--bg:#050a12;--muted:#a5b3c2;--accent:#42f5b0;--accent-deep:#0eb981;--line:rgba(150,255,217,.14);--surface:rgba(11,24,35,.76)}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
